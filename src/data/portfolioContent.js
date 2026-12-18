@@ -5,11 +5,11 @@ const ABOUT_DATA = [
 ];
 
 const SKILLS = [
-  { tag: 'LANGUAGES', title: 'LANGUAGES', items: ['Python', 'Java', 'JavaScript', 'Go'] },
+  { tag: 'LANGUAGES', title: 'LANGUAGES', items: ['Python', 'Java', 'JavaScript', 'TypeScript','Go'] },
 //   { tag: 'FRONTEND', title: 'FRONTEND', items: ['React (Next.js)'] },
-  { tag: 'BACKEND & FRONTEND', title: 'BACKEND & FRONTEND', items: ['Spring Boot', 'FastAPI','Node.js (Express)', 'React (Next.js)'] },
+  { tag: 'BACKEND & FRONTEND', title: 'BACKEND & FRONTEND', items: ['Spring Boot', 'FastAPI','Node.js (Express)', 'React (Next.js, Nest.js)'] },
   { title: 'AI / ML', items: ['HuggingFace', 'LangChain', 'PyTorch', 'spaCy', 'Prompt Engineering', 'RAG'] },
-  { tag: 'DATA', title: 'DATA', items: ['PostgreSQL', 'MySQL', 'SQLite', 'DuckDB', 'MongoDB'] },
+  { tag: 'DATA', title: 'DATA', items: ['PostgreSQL', 'MySQL', 'SQLite', 'DuckDB', 'MongoDB', 'Redis'] },
   { tag: 'DEVOPS & CLOUD', title: 'DEVOPS & CLOUD', items: ['Docker', 'Kubernetes', 'Git', 'AWS'] },
   { tag: 'DATA PROCESSING', title: 'DATA PROCESSING', items: ['Apache Kafka', 'Apache Flink', 'RabbitMQ'] },
   //{ tag: 'ENTERPRISE PLATFORM(S)', title: 'ENTERPRISE PLATFORM(S)', items: ['Temenos Transact T24'] },
@@ -17,6 +17,17 @@ const SKILLS = [
 ];
 
 const EXPERIENCE = [
+  {
+    role: 'Software Engineer',
+    company: 'Winmore',
+    location: 'Remote',
+    period: 'Nov 2026 – Present',
+    type: 'FULL-TIME',
+    tags: ['Typescript', 'MongoDB', 'React.js', 'Next.js', 'Git', 'REST APIs', 'AWS'],
+    bullets: [
+      'Currently building Rate Cards. Work in progress 🚧',
+    ],
+  },
   {
     role: 'Software Engineer Apprentice',
     company: 'UF WiCSE | UF ACM-W',
